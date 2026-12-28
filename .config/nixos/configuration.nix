@@ -9,9 +9,10 @@
     ./bluetooth.nix
     ./boot.nix
     ./fonts.nix
-    ./gnome.nix
     ./locale.nix
     ./network.nix
+    ./niri.nix
+    ./power.nix
   ];
 
   security.sudo.wheelNeedsPassword = true;
@@ -24,6 +25,7 @@
     ];
     shell = pkgs.fish;
     packages = with pkgs; [
+      adwaita-icon-theme
       alacritty
       bacon
       cargo-tarpaulin
@@ -39,11 +41,15 @@
       fzf
       gcc
       gh
+      gitui
       gleam
+      gnome-system-monitor
       google-chrome
       helix
       jq
+      nautilus
       nil
+      noctalia
       prek
       ripgrep
       starship
@@ -53,6 +59,7 @@
       unzip
       usage
       uv
+      xwayland-satellite
       zellij
       zip
     ];
@@ -69,10 +76,6 @@
   # Allow unfree packages
   nixpkgs.config.allowUnfree = true;
 
-  environment.systemPackages = with pkgs; [
-    gnomeExtensions.blur-my-shell
-  ];
-
   nix.settings.experimental-features = [
     "nix-command"
     "flakes"
@@ -85,5 +88,4 @@
   # Before changing this value read the documentation for this option
   # (e.g. man configuration.nix or on https://nixos.org/nixos/options.html).
   system.stateVersion = "25.11"; # Did you read the comment?
-
 }

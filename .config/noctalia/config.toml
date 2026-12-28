@@ -1,0 +1,108 @@
+[theme]
+mode = "dark"
+shell_mode = "follow"
+source = "builtin"
+builtin = "Catppuccin"
+
+[shell]
+avatar_path = "~/.config/nixos/assets/avatars/spooky.jpg"
+circular_avatar = false
+
+font_family = "Adwaita"
+
+screen_time_enabled = true
+polkit_agent = true
+
+[shell.panel]
+transparency_mode = "glass"
+control_center_placement = "floating"
+control_center_position = "center"
+borders = false
+
+[shell.window_switcher]
+mru = true
+
+[shell.greeter_sync]
+auto_sync = true
+
+[shell.launcher]
+layout = "simple"
+
+[shell.session]
+show_shortcuts = false
+
+[bar]
+order = ["default"]
+
+[bar.default]
+start = ["workspaces", "launcher"]
+center = ["clock"]
+end = ["control-center", "session"]
+
+margin_ends = "30%"
+
+background_opacity = 0.5
+concave_edge_corners = false
+
+[dock]
+enabled = true
+position = "bottom"
+auto_hide = true
+reserve_space = false
+layer = "overlay"
+
+pinned = ["org.gnome.Nautilus", "Alacritty", "google-chrome", "steam"]
+
+background_opacity = 0.5
+concave_edge_corners = false
+icon_shadow = true
+show_dots = true
+show_instance_count = false
+
+[widget.clock]
+format = "%a %e %b %H:%M"
+
+[location]
+auto_locate = false
+address = "London, UK"
+
+[wallpaper]
+enabled = true
+fill_mode = "crop"
+
+[wallpaper.default]
+path = "~/.config/nixos/assets/backgrounds/mountain.jpg"
+
+[control_center]
+show_avatar_border = false
+show_shortcut_labels = false
+
+[lockscreen]
+enabled = true
+fingerprint = false
+blurred_desktop = true
+transition = []
+
+[lockscreen_widgets]
+enabled = true
+widget_order = ["login_box_main"]
+
+[lockscreen_widgets.widget.login_box_main]
+type = "login_box"
+output = "DP-3"
+cx = 960.0
+cy = 540.0
+
+[lockscreen_widgets.widget.login_box_main.settings]
+layout = "compact"
+show_unlock_hint = false
+
+[nightlight]
+enabled = true
+
+[weather]
+enabled = true
+unit = "metric"
+
+[notification]
+enable_daemon = true
