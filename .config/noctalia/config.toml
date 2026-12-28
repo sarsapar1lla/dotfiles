@@ -45,6 +45,9 @@ concave_edge_corners = false
 icon_shadow = true
 show_dots = true
 
+[widget.clock]
+format = "%a %e %b %H:%M"
+
 [location]
 auto_locate = false
 address = "London, UK"
