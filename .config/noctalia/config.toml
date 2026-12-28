@@ -11,6 +11,7 @@ circular_avatar = false
 font_family = "Adwaita"
 
 screen_time_enabled = true
+polkit_agent = true
 
 [shell.panel]
 transparency_mode = "glass"
@@ -74,13 +75,17 @@ transition = []
 
 [lockscreen_widgets]
 enabled = true
-widget_order = ["lockscreen-login-box@DP-1"]
+widget_order = ["welcome_main", "login_box_main"]
 
-[lockscreen_widgets.widget."lockscreen-login-box@DP-1"]
+[lockscreen_widgets.widget.welcome_main]
+type = "welcome"
+output = "DP-3"
+
+[lockscreen_widgets.widget.login_box_main]
 type = "login_box"
-output = "DP-1"
+output = "DP-3"
 
-[lockscreen_widgets.widget."lockscreen-login-box@DP-1".settings]
+[lockscreen_widgets.widget.login_box_main.settings]
 layout = "compact"
 show_unlock_hint = false
 
@@ -90,3 +95,6 @@ enabled = true
 [weather]
 enabled = true
 unit = "metric"
+
+[notification]
+enable_daemon = true
