@@ -5,7 +5,7 @@ source = "builtin"
 builtin = "Catppuccin"
 
 [shell]
-avatar_path = "~/.config/nixos/assets/avatar.png"
+avatar_path = "~/.config/nixos/assets/avatars/ptarmigan.png"
 circular_avatar = false
 
 font_family = "Adwaita"
@@ -71,7 +71,7 @@ enabled = true
 fill_mode = "crop"
 
 [wallpaper.default]
-path = "~/.config/nixos/assets/itb.png"
+path = "~/.config/nixos/assets/backgrounds/mountain.jpg"
 
 [lockscreen]
 enabled = true
