@@ -43,6 +43,7 @@
       google-chrome
       helix
       jq
+      nautilus
       nil
       noctalia
       prek
