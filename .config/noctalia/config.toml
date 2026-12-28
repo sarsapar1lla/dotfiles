@@ -5,7 +5,7 @@ source = "builtin"
 builtin = "Catppuccin"
 
 [shell]
-avatar_path = "~/.face"
+avatar_path = "~/.config/nixos/assets/avatar.png"
 circular_avatar = false
 
 font_family = "Adwaita"
@@ -36,6 +36,7 @@ concave_edge_corners = false
 enabled = true
 position = "bottom"
 auto_hide = true
+reserve_space = false
 layer = "overlay"
 
 pinned = ["org.gnome.Nautilus", "Alacritty", "google-chrome", "steam"]
@@ -44,6 +45,10 @@ background_opacity = 0.5
 concave_edge_corners = false
 icon_shadow = true
 show_dots = true
+show_instance_count = false
+
+[shell.launcher]
+layout = "simple"
 
 [widget.clock]
 format = "%a %e %b %H:%M"
@@ -63,6 +68,18 @@ path = "~/.config/nixos/assets/itb.png"
 enabled = true
 fingerprint = false
 blurred_desktop = true
+transition = []
+
+[lockscreen_widgets]
+enabled = true
+
+[lockscreen_widgets.widget.login_box]
+type = "login_box"
+output = "DP-1"
+
+[lockscreen_widgets.widget.login_box.settings]
+layout = "compact"
+show_unlock_hint = false
 
 [nightlight]
 enabled = true
