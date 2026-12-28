@@ -53,6 +53,7 @@
       unzip
       usage
       uv
+      xwayland-satellite
       zellij
       zip
     ];
