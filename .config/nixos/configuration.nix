@@ -40,6 +40,7 @@
       fzf
       gcc
       gh
+      gitui
       gleam
       google-chrome
       helix
