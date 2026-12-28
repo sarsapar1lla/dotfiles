@@ -1,5 +1,8 @@
 [theme]
 mode = "dark"
+shell_mode = "follow"
+source = "builtin"
+builtin = "Catppuccin"
 
 [shell]
 avatar_path = "~/.face"
@@ -11,3 +14,49 @@ font_family = "Adwaita"
 transparency_mode = "glass"
 control_center_placement = "floating"
 control_center_position = "center"
+borders = false
+
+[shell.window_switcher]
+mru = true
+
+[bar]
+order = ["default"]
+
+[bar.default]
+start = ["workspaces", "launcher"]
+center = ["clock"]
+end = ["control-center", "session"]
+
+margin_ends = "30%"
+
+background_opacity = 0.5
+concave_edge_corners = false
+
+[dock]
+enabled = true
+position = "bottom"
+auto_hide = true
+layer = "overlay"
+
+pinned = ["org.gnome.Nautilus", "Alacritty", "google-chrome", "steam"]
+
+background_opacity = 0.5
+concave_edge_corners = false
+icon_shadow = true
+show_dots = true
+
+[location]
+auto_locate = false
+address = "London, UK"
+
+[wallpaper]
+enabled = true
+fill_mode = "crop"
+
+[wallpaper.default]
+path = "~/.config/nixos/assets/itb.png"
+
+[lockscreen]
+enabled = true
+fingerprint = false
+blurred_desktop = true
