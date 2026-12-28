@@ -12,6 +12,7 @@
     ./locale.nix
     ./network.nix
     ./niri.nix
+    ./power.nix
   ];
 
   security.sudo.wheelNeedsPassword = true;
