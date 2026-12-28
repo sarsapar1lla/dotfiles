@@ -10,6 +10,8 @@ circular_avatar = false
 
 font_family = "Adwaita"
 
+screen_time_enabled = true
+
 [shell.panel]
 transparency_mode = "glass"
 control_center_placement = "floating"
@@ -72,12 +74,17 @@ transition = []
 
 [lockscreen_widgets]
 enabled = true
+widget_order = ["welcome_main", "lockscreen-login-box@DP-1"]
 
-[lockscreen_widgets.widget.login_box]
+[lockscreen_widgets.widget.welcome_main]
+type = "welcome"
+output = "DP-1"
+
+[lockscreen_widgets.widget."lockscreen-login-box@DP-1"]
 type = "login_box"
 output = "DP-1"
 
-[lockscreen_widgets.widget.login_box.settings]
+[lockscreen_widgets.widget."lockscreen-login-box@DP-1".settings]
 layout = "compact"
 show_unlock_hint = false
 

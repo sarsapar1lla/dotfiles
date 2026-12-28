@@ -14,5 +14,11 @@
     };
   };
 
+  # Needed for auto-sync with the greeter
+  security.polkit = {
+    enable = true;
+    enablePkexecWrapper = true;
+  };
+
   services.displayManager.autoLogin.enable = false;
 }
