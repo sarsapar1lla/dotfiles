@@ -43,6 +43,7 @@
       gh
       gitui
       gleam
+      gnome-system-monitor
       google-chrome
       helix
       jq
