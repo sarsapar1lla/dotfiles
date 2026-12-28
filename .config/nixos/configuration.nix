@@ -9,9 +9,9 @@
     ./bluetooth.nix
     ./boot.nix
     ./fonts.nix
-    ./gnome.nix
     ./locale.nix
     ./network.nix
+    ./niri.nix
   ];
 
   security.sudo.wheelNeedsPassword = true;
@@ -71,16 +71,10 @@
   # Allow unfree packages
   nixpkgs.config.allowUnfree = true;
 
-  environment.systemPackages = with pkgs; [
-    gnomeExtensions.blur-my-shell
-  ];
-
   nix.settings.experimental-features = [
     "nix-command"
     "flakes"
   ];
-
-  programs.niri.enable = true;
 
   # This value determines the NixOS release from which the default
   # settings for stateful data, like file locations and database versions
@@ -89,5 +83,4 @@
   # Before changing this value read the documentation for this option
   # (e.g. man configuration.nix or on https://nixos.org/nixos/options.html).
   system.stateVersion = "25.11"; # Did you read the comment?
-
 }

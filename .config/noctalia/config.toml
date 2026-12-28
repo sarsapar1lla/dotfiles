@@ -60,3 +60,10 @@ path = "~/.config/nixos/assets/itb.png"
 enabled = true
 fingerprint = false
 blurred_desktop = true
+
+[nightlight]
+enabled = true
+
+[weather]
+enabled = true
+unit = "metric"
