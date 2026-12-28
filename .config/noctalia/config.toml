@@ -74,11 +74,7 @@ transition = []
 
 [lockscreen_widgets]
 enabled = true
-widget_order = ["welcome_main", "lockscreen-login-box@DP-1"]
-
-[lockscreen_widgets.widget.welcome_main]
-type = "welcome"
-output = "DP-1"
+widget_order = ["lockscreen-login-box@DP-1"]
 
 [lockscreen_widgets.widget."lockscreen-login-box@DP-1"]
 type = "login_box"

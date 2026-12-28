@@ -24,6 +24,7 @@
     ];
     shell = pkgs.fish;
     packages = with pkgs; [
+      adwaita-icon-theme
       alacritty
       bacon
       cargo-tarpaulin
