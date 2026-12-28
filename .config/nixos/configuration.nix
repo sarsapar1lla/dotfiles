@@ -44,6 +44,7 @@
       helix
       jq
       nil
+      noctalia
       prek
       ripgrep
       starship
