@@ -1,3 +1,4 @@
 pane_frames false
 theme "catppuccin-mocha"
 show_startup_tips false
+swap_layout_notification false

@@ -14,5 +14,7 @@
     };
   };
 
+  services.gvfs.enable = true;
+
   services.displayManager.autoLogin.enable = false;
 }
