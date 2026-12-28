@@ -22,6 +22,9 @@ borders = false
 [shell.window_switcher]
 mru = true
 
+[shell.greeter_sync]
+auto_sync = true
+
 [bar]
 order = ["default"]
 
@@ -75,15 +78,13 @@ transition = []
 
 [lockscreen_widgets]
 enabled = true
-widget_order = ["welcome_main", "login_box_main"]
-
-[lockscreen_widgets.widget.welcome_main]
-type = "welcome"
-output = "DP-3"
+widget_order = ["login_box_main"]
 
 [lockscreen_widgets.widget.login_box_main]
 type = "login_box"
 output = "DP-3"
+cx = 960.0
+cy = 540.0
 
 [lockscreen_widgets.widget.login_box_main.settings]
 layout = "compact"
