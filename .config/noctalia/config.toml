@@ -1,0 +1,13 @@
+[theme]
+mode = "dark"
+
+[shell]
+avatar_path = "~/.face"
+circular_avatar = false
+
+font_family = "Adwaita"
+
+[shell.panel]
+transparency_mode = "glass"
+control_center_placement = "floating"
+control_center_position = "center"
