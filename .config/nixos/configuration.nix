@@ -29,7 +29,6 @@
       alacritty
       bacon
       cargo-tarpaulin
-      cliphist
       colima
       devenv
       docker
@@ -60,6 +59,7 @@
       unzip
       usage
       uv
+      wl-clipboard
       xwayland-satellite
       zellij
       zip
