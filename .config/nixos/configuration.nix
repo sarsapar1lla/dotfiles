@@ -59,6 +59,7 @@
       unzip
       usage
       uv
+      wl-clipboard
       xwayland-satellite
       zellij
       zip
