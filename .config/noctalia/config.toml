@@ -11,16 +11,25 @@ circular_avatar = false
 font_family = "Adwaita"
 
 screen_time_enabled = true
-polkit_agent = true
+
+button_borders = false
+popup_borders = false
+card_borders = false
 
 [shell.panel]
 transparency_mode = "glass"
+borders = false
+
 control_center_placement = "floating"
 control_center_position = "center"
-borders = false
+
+session_placement = "floating"
+session_position = "center"
 
 [shell.window_switcher]
 mru = true
+style = "compact"
+show_caption = true
 
 [shell.greeter_sync]
 auto_sync = true
@@ -35,29 +44,35 @@ show_shortcuts = false
 order = ["default"]
 
 [bar.default]
-start = ["workspaces", "launcher"]
+start = ["workspaces"]
 center = ["clock"]
-end = ["control-center", "session"]
+end = ["session"]
 
-margin_ends = "30%"
+margin_ends = "40%"
 
 background_opacity = 0.5
 concave_edge_corners = false
+
+radius_top_left = 0.0
+radius_top_right = 0.0
 
 [dock]
 enabled = true
 position = "bottom"
 auto_hide = true
 reserve_space = false
-layer = "overlay"
+layer = "top"
 
 pinned = ["org.gnome.Nautilus", "Alacritty", "google-chrome", "steam"]
 
-background_opacity = 0.5
+background_opacity = 0.3
 concave_edge_corners = false
 icon_shadow = true
 show_dots = true
 show_instance_count = false
+
+radius_bottom_left = 0.0
+radius_bottom_right = 0.0
 
 [widget.clock]
 format = "%a %e %b %H:%M"
