@@ -29,6 +29,7 @@
       alacritty
       bacon
       cargo-tarpaulin
+      cliphist
       colima
       devenv
       docker

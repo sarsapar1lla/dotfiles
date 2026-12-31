@@ -121,3 +121,13 @@ unit = "metric"
 
 [notification]
 enable_daemon = true
+
+[calendar]
+enabled = true
+refresh_minutes = 15
+
+[calendar.account.uk_holidays]
+type = "ics"
+name = "UK Bank Holidays (England & Wales)"
+server_url = "https://www.gov.uk/bank-holidays/england-and-wales.ics"
+color = "secondary"
